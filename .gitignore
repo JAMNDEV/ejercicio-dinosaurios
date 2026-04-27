@@ -1,0 +1,6 @@
+# Java / Maven
+**/target/
+**/out/
+
+# OS
+.DS_Store

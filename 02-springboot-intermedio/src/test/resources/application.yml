@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;MODE=LEGACY;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+
+parque:
+  turistas-iniciales: 3
+  dinosaurios-carnivoros: 1
+  dinosaurios-herbivoros: 1
+  capacidad-maxima: 20
+  energia-inicial: 100
